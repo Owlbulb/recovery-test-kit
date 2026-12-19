@@ -1,0 +1,4 @@
+{
+  "healthy": {"integrity":"ok","jobs":[1,2]},
+  "wal-omitted": {"integrity":"ok","jobs":[1]}
+}
